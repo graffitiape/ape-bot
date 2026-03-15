@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#0a0a0f"/>
+  <!-- Ears -->
+  <circle cx="6.5" cy="13" r="3" stroke="#a78bfa" stroke-width="1.5" fill="none"/>
+  <circle cx="25.5" cy="13" r="3" stroke="#a78bfa" stroke-width="1.5" fill="none"/>
+  <!-- Head -->
+  <ellipse cx="16" cy="14.5" rx="9" ry="10" stroke="#a78bfa" stroke-width="1.5" fill="none"/>
+  <!-- Face / muzzle -->
+  <ellipse cx="16" cy="18" rx="5.5" ry="4.5" stroke="#a78bfa" stroke-width="1.2" fill="none"/>
+  <!-- Eyes -->
+  <circle cx="12" cy="13" r="1" fill="#00e676"/>
+  <circle cx="20" cy="13" r="1" fill="#00e676"/>
+  <!-- Nostrils -->
+  <circle cx="14" cy="18.5" r="0.8" fill="#a78bfa"/>
+  <circle cx="18" cy="18.5" r="0.8" fill="#a78bfa"/>
+  <!-- Mouth -->
+  <path d="M14 21c1 .7 3 .7 4 0" stroke="#a78bfa" stroke-width="1" fill="none" stroke-linecap="round"/>
+</svg>
